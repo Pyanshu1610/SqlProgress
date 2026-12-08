@@ -1,29 +1,41 @@
---Joins
 select *
 from customers
-
-select *
-from orders
+where country!='Germany'
 
 select *
 from customers
-Inner join orders
-on id=customer_id
+where score>500
 
-select 
-customers.id,
-customers.first_name,
-orders.order_id,
-orders.order_date
+
+select *
 from customers
-inner join orders
-on id=customer_id
+where country='USA' AND score>500
 
-select 
-c.id,
-c.first_name,
-o.order_id,
-o.order_date
-from customers as c
-inner join orders as o
-on c.id=o.customer_id
+
+select *
+from customers
+where country='USA' or score>500
+
+select *
+from customers 
+where not score<500
+
+select *
+from customers
+where score between 100 and 500
+
+select *
+from customers
+where country in('Germany','USA')
+
+select *
+from customers
+where country like 'U%'
+
+select *
+from customers
+where first_name like '%r%'
+
+select *
+from customers
+where first_name like '__r%'
