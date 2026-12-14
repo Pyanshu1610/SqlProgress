@@ -26,3 +26,28 @@ from Sales.Employees
 Except
 select FirstName,LastName
 from Sales.Customers
+
+select *
+from Sales.Customers
+
+select *
+from Sales.Employees
+
+select firstName,LastName
+from Sales.Customers
+Except
+select firstName,LastName
+from Sales.Employees
+order by FirstName desc
+
+select firstName,LastName
+from Sales.Customers
+intersect
+select firstName,LastName
+from Sales.Employees
+
+select *
+from Sales.Orders
+union
+select *
+from Sales.OrdersArchive
